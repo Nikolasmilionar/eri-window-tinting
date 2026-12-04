@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Window Tinting in Peterborough | ERI Window Tinting</title>
+<meta name="description" content="Car window tinting, chameleon windscreens, smoked lights and dechromes from our Star Road studio in Peterborough. Rated 4.9 from 268 Google reviews.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500;125,800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/urus.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"ERI Window Tinting","telephone":"+447340094871",
+ "address":{"@type":"PostalAddress","streetAddress":"225A Star Road","addressLocality":"Peterborough","postalCode":"PE1 5ET","addressCountry":"GB"},
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"268"},
+ "sameAs":["https://www.instagram.com/eri_window_tinting/","https://www.facebook.com/profile.php?id=100083099053715"]}
+</script>
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('anim');</script>
+<style>
+/* his studio: black, hex-LED white, the yellow of the floor tiles and the wall sign */
+:root{--bg:#0b0b0b;--bg2:#141414;--fg:#f4f4f2;--grey:#a3a39e;--line:rgb(244 244 242 / .14);--yellow:#f2b705;
+  --wide:'Archivo',sans-serif;--sans:Inter,system-ui,sans-serif;--gut:20px;--ease:cubic-bezier(.22,.61,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gut)}
+.caps{font-family:var(--wide);font-stretch:125%;text-transform:uppercase;letter-spacing:.02em;font-weight:800;line-height:1}
+.label{font:500 12px/1 var(--wide);font-stretch:125%;text-transform:uppercase;letter-spacing:.1em;color:var(--grey)}
+h2{font-size:32px}
+section{padding:72px 0}
+.lead{color:var(--grey);margin-top:14px;max-width:46ch}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;font:800 15px/1 var(--wide);font-stretch:125%;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--fg);transition:background .4s var(--ease),color .4s var(--ease)}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.btn.main{background:var(--yellow);border-color:var(--yellow);color:var(--bg)}
+.btn.main:hover{background:transparent;color:var(--yellow)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+
+/* header: logo + three-line menu */
+header{position:sticky;top:0;z-index:50;background:rgb(11 11 11 / .92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo img{height:40px;width:auto;mix-blend-mode:lighten}
+.links{display:none}
+.burger{width:48px;height:48px;display:grid;place-content:center;gap:6px;background:none;border:0;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:26px;height:2px;background:var(--fg);transition:transform .4s var(--ease),opacity .3s}
+.menu-open .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+.menu{position:fixed;inset:68px 0 0;z-index:49;background:var(--bg);padding:28px var(--gut) calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column;overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-10px);transition:opacity .4s var(--ease),transform .4s var(--ease),visibility 0s .4s}
+.menu-open .menu{visibility:visible;opacity:1;transform:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.menu nav a{display:flex;justify-content:space-between;align-items:center;font:800 28px/1 var(--wide);font-stretch:125%;text-transform:uppercase;padding:18px 0;border-bottom:1px solid var(--line)}
+.menu nav a::after{content:"→";color:var(--yellow);font-family:var(--sans);font-weight:400}
+.menu .ctas{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:28px}
+.menu .info{margin-top:28px;display:grid;gap:18px}
+.menu .info p{color:var(--grey);font-size:15px}
+.menu .info b{display:block;color:var(--fg);font-weight:500;margin-top:2px}
+.menu .social{display:flex;gap:22px;margin-top:4px}
+.menu .social a{min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid var(--line)}
+.menu-open{overflow:hidden}
+
+/* hero */
+.hero{position:relative;padding:0}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(11 11 11 / 0) 35%,rgb(11 11 11 / .55) 62%,rgb(11 11 11 / .96) 100%)}
+.hero .copy{position:absolute;left:0;right:0;bottom:26px;z-index:1}
+.where{display:inline-block;white-space:nowrap;font:500 11px/1 var(--wide);font-stretch:125%;text-transform:uppercase;letter-spacing:.06em;color:var(--bg);background:var(--yellow);padding:8px 10px}
+h1{font-size:40px;line-height:.98;margin-top:16px}
+.hero p{color:#d7d7d3;margin-top:12px;max-width:34ch}
+.hero .ctas{display:none}
+
+/* Google line */
+.rating{padding:26px 0;border-bottom:1px solid var(--line)}
+.rating .wrap{display:flex;align-items:center;gap:16px}
+.score{font:800 56px/1 var(--wide);font-stretch:125%}
+.stars{color:var(--yellow);font-size:20px;letter-spacing:2px;line-height:1}
+.rating .count{margin-top:8px;color:var(--grey);font-size:15px}
+.rating .count b{color:var(--fg);font-weight:500}
+
+/* services: his own list */
+.services ol{margin-top:34px;border-top:1px solid var(--line)}
+.services li{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.services .n{font:500 13px/1.9 var(--wide);font-stretch:125%;color:var(--yellow)}
+.services h3{font-size:20px}
+.services p{grid-column:2;color:var(--grey);font-size:15px}
+.services .note{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;color:var(--grey)}
+
+/* work: swipe on phones, grid on wide screens */
+.work{padding-bottom:40px}
+.work .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:28px var(--gut) 8px;margin:0 calc(var(--gut) * -1);scroll-padding:0 var(--gut)}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 74%;scroll-snap-align:start}
+.track img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.track figcaption{color:var(--grey);font-size:13px;margin-top:8px}
+.swipe{color:var(--grey);font-size:13px}
+
+/* studio */
+.studio{background:var(--bg2)}
+.studio .wrap{display:grid;gap:28px}
+.studio img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.studio address{font-style:normal;margin-top:18px;font-size:18px}
+.studio .btn{margin-top:24px}
+
+/* reviews */
+.reviews .top{display:flex;align-items:center;gap:16px;margin-top:22px}
+.reviews ul{margin-top:18px}
+.reviews li{padding:22px 0;border-bottom:1px solid var(--line)}
+.reviews li .stars{font-size:15px}
+.reviews blockquote{margin-top:10px}
+.reviews cite{display:block;font-style:normal;margin-top:12px;color:var(--grey);font-size:14px}
+.reviews cite b{color:var(--fg);font-weight:500}
+.reviews .more{margin-top:26px}
+.reviews .more .btn{min-height:48px;font-size:13px}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq .list{margin-top:26px;border-top:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none;font:800 17px/1.25 var(--wide);font-stretch:125%;text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--yellow);font:400 26px/1 var(--sans);transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--grey);padding:0 0 22px;max-width:60ch}
+
+/* contact */
+.contact{border-top:1px solid var(--line);text-align:left}
+.contact .ctas{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:28px;max-width:520px}
+.contact .info{margin-top:30px;display:grid;gap:6px;color:var(--grey)}
+.contact .info a{color:var(--fg);min-height:40px;display:inline-flex;align-items:center;width:fit-content;border-bottom:1px solid var(--line)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 calc(110px + env(safe-area-inset-bottom));color:var(--grey);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+footer img{height:30px;width:auto;mix-blend-mode:lighten}
+
+/* phones: call / quote always in reach */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1.4fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgb(11 11 11 / .94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{min-height:50px;padding:0 10px}
+
+.anim .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.anim .rv.in{opacity:1;transform:none}
+
+@media (min-width:900px){
+  :root{--gut:40px}
+  section{padding:110px 0}
+  h2{font-size:46px}
+  .links{display:flex;align-items:center;gap:32px;font:500 13px/1 var(--wide);font-stretch:125%;text-transform:uppercase;letter-spacing:.08em}
+  .links a:not(.btn){color:#cfcfcb}
+  .links a:not(.btn):hover{color:var(--fg)}
+  .links .btn{min-height:44px;padding:0 18px;font-size:13px}
+  .burger,.menu,.bar{display:none}
+  header .wrap{height:80px}
+  .logo img{height:46px}
+  /* wide screens: copy left, the portrait Urus shot right at full height */
+  .hero{display:grid;grid-template-columns:1fr 1fr}
+  .hero img{grid-column:2;grid-row:1;aspect-ratio:auto;height:calc(100svh - 80px);min-height:560px}
+  .hero::after{left:50%;background:linear-gradient(90deg,var(--bg) 0%,rgb(11 11 11 / 0) 28%)}
+  .hero .copy{position:static;grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-end}
+  .hero .copy .wrap{width:min(100%,590px);margin:0;padding-right:40px}
+  h1{font-size:72px;max-width:11ch}
+  .hero p{font-size:18px}
+  .hero .ctas{display:flex;gap:12px;margin-top:32px}
+  .rating .wrap{justify-content:center}
+  .services .wrap{display:grid;grid-template-columns:5fr 7fr;gap:60px}
+  .services ol{margin-top:0}
+  .services h3{font-size:24px}
+  .track{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:34px 0 0}
+  .swipe{display:none}
+  .studio .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:60px}
+  .reviews ul{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+  .faq .wrap{display:grid;grid-template-columns:5fr 7fr;gap:60px}
+  .faq .list{margin-top:0}
+  footer{padding-bottom:30px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="ERI Window Tinting, back to top"><img src="img/logo.jpg" width="600" height="180" alt="ERI Window Tinting"></a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#find-us">Find us</a>
+      <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav aria-label="Menu">
+    <a href="#services">Services</a>
+    <a href="#work">Our work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#find-us">Find us</a>
+  </nav>
+  <div class="ctas">
+    <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+    <a class="btn" href="tel:+447340094871">Call</a>
+  </div>
+  <div class="info">
+    <p>Phone<b>07340 094871</b></p>
+    <p>Studio<b>225A Star Road, Peterborough PE1 5ET</b></p>
+    <p>Bookings<b>By appointment, message or call ahead</b></p>
+    <div class="social">
+      <a href="https://www.instagram.com/eri_window_tinting/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=100083099053715" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero">
+  <img src="img/urus.jpg" width="900" height="1126" fetchpriority="high" alt="Black Lamborghini Urus with an ERI Window Tinting plate in the Star Road studio">
+  <div class="copy"><div class="wrap">
+    <span class="where">Window tinting in Peterborough</span>
+    <h1 class="caps">Make your car stand out</h1>
+    <p>Window tints, chameleon windscreens and dechromes from our Star Road studio.</p>
+    <div class="ctas">
+      <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+      <a class="btn" href="tel:+447340094871">Call 07340 094871</a>
+    </div>
+  </div></div>
+</section>
+
+<div class="rating" aria-label="Google rating">
+  <div class="wrap">
+    <span class="score">4.9</span>
+    <div><div class="stars" aria-hidden="true">★★★★★</div><p class="count"><b>268 reviews</b> on Google</p></div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div>
+      <h2 class="caps rv">What we do</h2>
+      <p class="lead rv">Fitted at our Star Road studio, using premium film.</p>
+    </div>
+    <div>
+      <ol>
+        <li class="rv"><span class="n">01</span><h3 class="caps">Window tinting</h3><p>Rear and all-round privacy tint.</p></li>
+        <li class="rv"><span class="n">02</span><h3 class="caps">Chameleon windscreens</h3><p>Colour-shift tint in light blue, deep blue, green and orange.</p></li>
+        <li class="rv"><span class="n">03</span><h3 class="caps">Smoked lights</h3><p>Head and tail light smoke for a darker look.</p></li>
+        <li class="rv"><span class="n">04</span><h3 class="caps">Dechrome &amp; debadge</h3><p>Chrome trim blacked out, badges removed.</p></li>
+        <li class="rv"><span class="n">05</span><h3 class="caps">Car wrapping</h3><p>Gloss black roofs, door handles and trim.</p></li>
+        <li class="rv"><span class="n">06</span><h3 class="caps">Ambient lighting</h3><p>Interior ambient light fitted.</p></li>
+        <li class="rv"><span class="n">07</span><h3 class="caps">Windscreen replacement</h3><p>Ask us about your car.</p></li>
+      </ol>
+      <div class="note rv">Prices depend on the car and the job.
+        <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="head"><h2 class="caps rv">Our work</h2><span class="swipe">Swipe →</span></div>
+    <div class="track">
+      <figure><img src="img/g-huracan-front.jpg" width="720" height="960" loading="lazy" alt="Black Lamborghini Huracan under the hex lights"><figcaption>Huracán, front door privacy tint</figcaption></figure>
+      <figure><img src="img/g-bmw-side.jpg" width="720" height="960" loading="lazy" alt="BMW 7 Series side profile with dark tinted windows"><figcaption>BMW 7 Series, full dechrome</figcaption></figure>
+      <figure><img src="img/g-huracan-mirror.jpg" width="720" height="960" loading="lazy" alt="Hex lights reflected in a black Huracan mirror"><figcaption>Huracán under the hex lights</figcaption></figure>
+      <figure><img src="img/g-urus-light.jpg" width="720" height="960" loading="lazy" alt="Lamborghini Urus rear light close-up"><figcaption>Lamborghini Urus</figcaption></figure>
+      <figure><img src="img/g-huracan-rear.jpg" width="720" height="960" loading="lazy" alt="Black Lamborghini Huracan from the rear in the studio"><figcaption>Huracán</figcaption></figure>
+      <figure><img src="img/g-bmw-inside.jpg" width="720" height="960" loading="lazy" alt="BMW 7 Series tinted window and cream leather interior"><figcaption>BMW 7 Series</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="find-us">
+  <div class="wrap">
+    <img class="rv" src="img/bmw-rear.jpg" width="900" height="1200" loading="lazy" alt="Black BMW 7 Series in the ERI studio with the ERI sign on the wall">
+    <div>
+      <h2 class="caps rv">Our Star Road studio</h2>
+      <p class="lead rv">The studio under the hex lights you see in every photo. Bookings are by appointment, so message or call ahead.</p>
+      <address class="rv">225A Star Road<br>Eastgate, Peterborough PE1 5ET</address>
+      <a class="btn rv" href="https://www.google.com/maps/place/ERI+Car+Window+Tinting/@52.578314,-0.2284846,17z/data=!3m1!4b1!4m6!3m5!1s0x4877f1a541ba3043:0xaea92730a0b1b1b8!8m2!3d52.578314!4d-0.2284846!16s%2Fg%2F11s7r9x1bb" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2 class="caps rv">What drivers say</h2>
+    <div class="top rv"><span class="score">4.9</span><div><div class="stars" aria-hidden="true">★★★★★</div><p class="count" style="margin-top:8px;color:var(--grey)"><b style="color:var(--fg);font-weight:500">268 reviews</b> on Google</p></div></div>
+    <ul>
+      <li class="rv"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Great work by the gents over at ERI, fitted me in and were extremely helpful. … Great price and quick turn around, couldn’t recommend them more as the work carried out is fantastic.”</blockquote><cite><b>StevenR487</b>, 2 weeks ago</cite></li>
+      <li class="rv"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Had tint to the back half of my car today. Excellent service. They were very polite and professional. The windows look fantastic and the price was very reasonable. I would definitely recommend this business”</blockquote><cite><b>Claire Burton</b>, 3 weeks ago</cite></li>
+      <li class="rv"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Absolutely brilliant service. Did the front chameleon tint and one side of my rear windows as one window had been replaced and wasnt tinted. Fast and efficient service. Thank you very much.”</blockquote><cite><b>Karl Gagin</b>, a month ago</cite></li>
+      <li class="rv"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Very welcoming and professional, able to watch the process and chat, sound guys, definitely use again”</blockquote><cite><b>Gary neale</b>, 4 months ago</cite></li>
+    </ul>
+    <div class="more rv"><a class="btn" href="https://www.google.com/maps/place/ERI+Car+Window+Tinting/@52.578314,-0.2284846,17z/data=!3m1!4b1!4m6!3m5!1s0x4877f1a541ba3043:0xaea92730a0b1b1b8!8m2!3d52.578314!4d-0.2284846!16s%2Fg%2F11s7r9x1bb" target="_blank" rel="noopener">Read all reviews on Google ↗</a></div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2 class="caps rv">Good to know</h2>
+    <div class="list">
+      <details class="rv"><summary>Is window tint legal?</summary><p>The front windscreen must let at least 75% of light through and the front side windows must let at least 70% of light through.</p></details>
+      <details class="rv"><summary>Do I need to book?</summary><p>Yes, it’s by appointment. Message us or call 07340 094871 to book a slot.</p></details>
+      <details class="rv"><summary>Where are you?</summary><p>225A Star Road, Eastgate, Peterborough PE1 5ET.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2 class="caps rv">Get your car booked in</h2>
+    <p class="lead rv">Tell us the car and what you’re after, and we’ll come back with a price.</p>
+    <div class="ctas rv">
+      <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+      <a class="btn" href="tel:+447340094871">Call</a>
+    </div>
+    <div class="info rv">
+      <a href="tel:+447340094871">07340 094871</a>
+      <a href="https://www.instagram.com/eri_window_tinting/" target="_blank" rel="noopener">@eri_window_tinting</a>
+      <a href="https://www.facebook.com/profile.php?id=100083099053715" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.jpg" width="600" height="180" alt="ERI Window Tinting">
+    <span>225A Star Road, Peterborough</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn main" href="https://wa.me/447340094871?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20window%20tinting." target="_blank" rel="noopener">Get a quote</a>
+  <a class="btn" href="tel:+447340094871">Call</a>
+</div>
+
+<script>
+// three-line menu: open/close, closes on a link, on Esc
+const root = document.documentElement, burger = document.querySelector('.burger');
+const setMenu = open => { root.classList.toggle('menu-open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+burger.addEventListener('click', () => setMenu(!root.classList.contains('menu-open')));
+document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// content rises in as it scrolls into view
+if (root.classList.contains('anim')) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+desktop.ini
+.claude/
+# source screenshots and preview images stay local
+fotky/
+screens/
+ERI-*.jpg
